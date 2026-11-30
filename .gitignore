@@ -1,0 +1,10 @@
+# Android Studio / IntelliJ settings (per computer)
+.idea/
+*.iml
+# Build outputs and local machine files
+.gradle/
+build/
+local.properties
+captures/
+# macOS
+.DS_Store
